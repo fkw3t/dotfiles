@@ -1,13 +1,17 @@
+export PATH="/usr/sbin:$PATH"
 # general envs
-export PATH=$HOME/bin:/usr/local/bin:$PATH
 export ZSH="$HOME/.oh-my-zsh"
 export LANG=en_US.UTF-8
-export BAT_THEME="lackluster"
+export BAT_THEME="Lackluster"
+export PATH=$HOME/bin:/usr/local/bin:$PATH
 export PATH="$PATH:/opt/nvim-linux64/bin"
-export PATH=$PATH:/usr/local/go/bin
+export PATH=/usr/local/pear/bin:$PATH
+export PATH=$PATH:$HOME/go/bin
+export PATH="$HOME/.local/bin:$PATH"
+export PATH="$PATH:$HOME/.lmstudio/bin"
 
 # general aliases
-alias cat="batcat"
+alias cat="bat"
 alias lzd='lazydocker'
 alias docker-compose="docker compose --compatibility $@"
 
@@ -62,4 +66,18 @@ SPACESHIP_PROMPT_ADD_NEWLINE=false
 # kubectl
 source <(kubectl completion zsh)
 alias k=kubectl
+alias mk=minikube
 complete -F __start_kubectl k
+export PATH="$HOME/.npm-global/bin:$PATH"
+
+# Integrações específicas desta máquina ficam fora do repositório.
+[[ -r "$HOME/.zshrc.local" ]] && source "$HOME/.zshrc.local"
+
+# fzf
+if (( $+commands[fzf] )); then
+  source <(fzf --zsh)
+fi
+HISTFILE=~/.zsh_history
+HISTSIZE=10000
+SAVEHIST=10000
+setopt appendhistory
