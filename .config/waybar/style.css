@@ -1,0 +1,172 @@
+* {
+  /* use the nerd font only as an icon fallback */
+  font-family: Geist, "JetBrainsMono Nerd Font";
+  font-size: 15.5px;
+  min-height: 0;
+  padding-right: 2px;
+  padding-left: 2px;
+}
+
+#waybar {
+  background: transparent;
+  color: #c6d0f5;
+  margin-top: 0px;
+}
+
+#workspaces {
+  border-radius: 5px;
+  margin: 5px;
+  background: transparent;
+  margin-left: 1rem;
+}
+
+#workspaces button {
+  color: #7a7a7a;
+  background: transparent;
+  border-radius: 5px;
+  padding: 0 0.6rem;
+  font-family: Geist;
+}
+
+#workspaces button.active {
+  color: #c6d0f5;
+  background-color: #1c1c1c;
+  border-radius: 5px;
+  font-weight: 800;
+}
+
+#workspaces button:hover {
+  color: #c6d0f5;
+  border-radius: 5px;
+}
+
+#workspaces button.empty:not(.active) {
+  min-width: 0;
+  min-height: 0;
+  padding: 0;
+  margin: 0;
+  border-width: 0;
+  font-size: 0;
+}
+
+#custom-music,
+#tray,
+#backlight,
+#clock,
+#battery,
+#pulseaudio,
+#network,
+#cpu,
+#memory,
+#custom-lock,
+#custom-bluetooth,
+#custom-network,
+#custom-reboot,
+#custom-power {
+  padding: 0 0.5rem;
+  border-radius: 0px 5px 5px 0px;
+}
+
+#cpu {
+  margin-right: 1.5rem;
+  margin-left: 1rem;
+}
+
+#cpu,
+#memory {
+  color: #7a7a7a;
+}
+
+#custom-stream_status {
+  padding: 0.5rem 1rem;
+  margin: 5px 0;
+  border-radius: 0px 5px 5px 0px;
+}
+
+#custom-stream_status.up {
+  color: #c3e88d;
+}
+#custom-stream_status.warning {
+  color: #ff9e64;
+}
+#custom-stream_status.down {
+  color: #ffaa88;
+}
+
+#memory {
+  border-radius: 0px 5px 5px 0px;
+}
+
+#clock {
+  color: #c6d0f5;
+  font-weight: 800;
+  border-radius: 5px;
+  margin-right: 1rem;
+}
+
+#backlight {
+  color: #e5c890;
+}
+
+#backlight,
+#battery {
+  border-radius: 0;
+}
+
+#pulseaudio {
+  color: #aaaaaa;
+  border-radius: 5px;
+  margin-right: 0.6rem;
+}
+
+#custom-bluetooth {
+  color: #aaaaaa;
+  border-radius: 5px 0px 0px 5px;
+}
+
+#custom-network {
+  color: #aaaaaa;
+  border-radius: 0px 5px 5px 0px;
+  margin-right: 0.6rem;
+}
+
+#custom-lock {
+  color: #aaaaaa;
+  border-radius: 5px 0px 0px 5px;
+}
+
+#custom-reboot {
+  color: #aaaaaa;
+  border-radius: 0;
+}
+
+#custom-power {
+  color: #aaaaaa;
+  border-radius: 0px 5px 5px 0px;
+}
+
+#tray {
+  margin-right: 1rem;
+  margin-left: 1rem;
+  border-radius: 5px;
+}
+
+#custom-notification {
+  color: #aaaaaa;
+}
+
+#custom-spotify {
+  color: #1DB954;
+  border-radius: 5px;
+  padding: 0 0.5rem;
+  margin-right: 0;
+}
+
+#custom-lmstudio {
+  margin: 0 0.6rem;
+}
+
+#custom-spotify.paused,
+#custom-spotify.stopped {
+  color: #1DB954;
+}

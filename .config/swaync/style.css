@@ -1,0 +1,226 @@
+:root {
+  --bg: #101010;
+  --bg-hover: #1c1c1c;
+  --fg: #e8e8e8;
+  --fg-dim: #9a9a9a;
+  --accent: #c6d0f5;
+  --critical: #ff6b6b;
+  --low: #6a6a6a;
+  --radius: 5px;
+  --gap: 6px;
+  --icon-size: 40px;
+  --font: "Geist";
+}
+
+@define-color bg #101010;
+@define-color text-color #e8e8e8;
+
+.notificationwindow,
+.blank-window,
+.floating-notifications {
+  background: transparent;
+}
+
+.notification-row .notification-background {
+  padding: var(--gap);
+}
+
+.notification-row .notification-background .notification {
+  background: var(--bg);
+  border: none;
+  border-radius: var(--radius);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.55);
+  transition: background 0.15s ease-in-out;
+}
+
+.notification-row .notification-background .notification:hover {
+  background: var(--bg-hover);
+}
+
+/* left accent by urgency */
+.notification-row .notification-background .notification.normal {
+  border-left: 3px solid var(--accent);
+}
+.notification-row .notification-background .notification.low {
+  border-left: 3px solid var(--low);
+}
+.notification-row .notification-background .notification.critical {
+  border-left: 3px solid var(--critical);
+}
+
+.notification-row .notification-background .notification .notification-default-action {
+  padding: 10px 12px;
+  margin: 0;
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  color: var(--fg);
+  border-radius: var(--radius);
+}
+
+.notification-row .notification-background .notification .notification-default-action:hover {
+  background: transparent;
+}
+
+.notification-row .notification-background .notification .notification-default-action .notification-content {
+  background: transparent;
+  padding: 0;
+}
+
+/* hide the overlaid app icon */
+.notification-row .notification-background .notification .notification-default-action .notification-content .image {
+  -gtk-icon-filter: none;
+  -gtk-icon-size: var(--icon-size);
+  border-radius: 100%;
+  background: #1f1f1f;
+  min-width: var(--icon-size);
+  min-height: var(--icon-size);
+  margin-right: 12px;
+}
+.notification-row .notification-background .notification .notification-default-action .notification-content .app-icon {
+  display: none;
+}
+
+.notification-row .notification-background .notification .notification-default-action .notification-content .text-box label {
+  filter: none;
+}
+.notification-row .notification-background .notification .notification-default-action .notification-content .text-box .summary {
+  font-family: var(--font);
+  font-size: 14px;
+  font-weight: bold;
+  color: var(--fg);
+  text-shadow: none;
+}
+.notification-row .notification-background .notification .notification-default-action .notification-content .text-box .body {
+  font-family: var(--font);
+  font-size: 12px;
+  color: var(--fg-dim);
+  text-shadow: none;
+}
+.notification-row .notification-background .notification .notification-default-action .notification-content .text-box .time {
+  font-family: var(--font);
+  font-size: 11px;
+  color: var(--fg-dim);
+  margin-right: 0;
+}
+
+.close-button {
+  background: transparent;
+  color: var(--fg-dim);
+  border: none;
+  box-shadow: none;
+  border-radius: 3px;
+  min-width: 22px;
+  min-height: 22px;
+  margin: 4px;
+  padding: 0;
+}
+.close-button:hover {
+  background: var(--bg-hover);
+  color: var(--fg);
+  box-shadow: none;
+  border: none;
+}
+
+/* secondary actions */
+.notification-row .notification-background .notification .notification-alt-actions {
+  background: transparent;
+  padding: 0 10px 10px 10px;
+}
+.notification-row .notification-background .notification .notification-action > button {
+  background: var(--bg-hover);
+  color: var(--fg);
+  border: none;
+  border-radius: 3px;
+  padding: 6px 10px;
+  font-family: var(--font);
+  font-size: 12px;
+}
+.notification-row .notification-background .notification .notification-action > button:hover {
+  background: #2a2a2a;
+}
+
+.notification-group .notification-group-buttons,
+.notification-group .notification-group-headers {
+  margin: 0 12px;
+  color: var(--fg);
+  font-family: var(--font);
+}
+.notification-group .notification-group-close-button .close-button {
+  margin: 8px;
+}
+.notification-group.collapsed.not-expanded {
+  opacity: 0.35;
+}
+
+/* control center */
+.control-center {
+  background: var(--bg);
+  border: 1px solid #2a2a2a;
+  border-radius: var(--radius);
+  color: var(--fg);
+  font-family: var(--font);
+}
+.control-center .control-center-list-placeholder {
+  opacity: 0.4;
+}
+.control-center .control-center-list .notification {
+  box-shadow: none;
+}
+
+/* control center widgets */
+.widget {
+  margin: 6px;
+  padding: 8px;
+  border-radius: var(--radius);
+  background: var(--bg-hover);
+  color: var(--fg);
+  font-family: var(--font);
+}
+.widget-title > label,
+.widget-inhibitors > label {
+  font-size: 1.2rem;
+  color: var(--fg);
+}
+.widget-dnd label,
+.widget-label > label {
+  font-size: 1rem;
+  color: var(--fg);
+}
+.widget-menubar > .menu-button-bar > .start {
+  margin-left: 6px;
+}
+.widget-menubar > .menu-button-bar > .end {
+  margin-right: 6px;
+}
+.widget-menubar > .menu-button-bar > .widget-menubar-container button,
+.widget-buttons-grid flowboxchild > button,
+.widget-title > button,
+.widget-dnd switch,
+.widget-dnd switch slider {
+  border: none;
+  border-radius: 3px;
+  background: #2a2a2a;
+  color: var(--fg);
+}
+.widget-menubar > revealer * button {
+  border: none;
+  border-radius: 3px;
+  background: #2a2a2a;
+  color: var(--fg);
+  margin: 4px;
+}
+
+.notification-row .notification-background .notification .notification-default-action .notification-content progressbar {
+  margin-top: 6px;
+}
+
+/* inline reply */
+.notification-row .notification-background .notification .notification-default-action .notification-content .inline-reply .inline-reply-entry,
+.notification-row .notification-background .notification .notification-default-action .notification-content .inline-reply .inline-reply-button {
+  background: var(--bg-hover);
+  border: 1px solid #2a2a2a;
+  border-radius: 3px;
+  color: var(--fg);
+  font-family: var(--font);
+}

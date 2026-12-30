@@ -1,0 +1,126 @@
+{
+  "output": "DP-1",
+  "layer": "top",
+  "position": "top",
+  "margin-top": 6,
+  "modules-left": ["hyprland/workspaces"],
+  "modules-center": ["clock", "custom/notification"],
+  "modules-right": [
+    "custom/spotify",
+    "custom/lmstudio",
+    "pulseaudio",
+    "custom/bluetooth",
+    "custom/network",
+    "custom/lock",
+    "custom/reboot",
+    "custom/power"
+  ],
+  "hyprland/workspaces": {
+    "format": "{name}",
+    "all-outputs": false,
+    "active-only": false,
+    "show-special": false,
+    "sort-by": "number",
+    "enable-bar-scroll": false
+  },
+
+  "clock": {
+    "timezone": "America/Sao_Paulo",
+    "tooltip-format": "<big>{:%Y %B}</big>\n<tt><small>{calendar}</small></tt>",
+    "format": "{:%b %d, %H:%M}",
+    "on-click": "gnome-calendar"
+  },
+
+  "custom/notification": {
+    "escape": true,
+    "exec": "swaync-client -swb",
+    "exec-if": "which swaync-client",
+    "format": "{icon}",
+    "format-icons": {
+      "dnd-inhibited-none": " ",
+      "dnd-inhibited-notification": " <span foreground='red'><sup></sup></span>",
+      "dnd-none": " ",
+      "dnd-notification": " <span foreground='red'><sup></sup></span>",
+      "inhibited-none": " ",
+      "inhibited-notification": " <span foreground='red'><sup></sup></span>",
+      "none": " ",
+      "notification": " <span foreground='red'><sup></sup></span>"
+    },
+    "on-click": "swaync-client -t -sw",
+    "on-click-right": "swaync-client -d -sw",
+    "return-type": "json",
+    "tooltip": false
+  },
+
+  "custom/spotify": {
+    "escape": true,
+    "exec": "$HOME/.config/waybar/scripts/spotify-status.sh",
+    "exec-if": "pgrep spotify",
+    "format": "",
+    "interval": 3,
+    "on-click": "$HOME/.config/waybar/scripts/spotify-toggle.sh",
+    "on-click-middle": "playerctl -p spotify play-pause",
+    "on-click-right": "playerctl -p spotify next",
+    "on-scroll-down": "playerctl -p spotify previous",
+    "on-scroll-up": "playerctl -p spotify next",
+    "return-type": "json",
+    "tooltip": true
+  },
+
+  "custom/lmstudio": {
+    "escape": true,
+    "exec": "$HOME/.config/waybar/scripts/lmstudio-status.sh",
+    "exec-if": "pgrep -f '/home/eliabnertxmq/.lmstudio'",
+    "format": "󰚩",
+    "interval": 3,
+    "on-click": "$HOME/.config/waybar/scripts/lmstudio-toggle.sh",
+    "tooltip": true
+  },
+
+  "pulseaudio": {
+    "format": "{icon}  <span weight=\"800\">{volume}%</span>",
+    "format-muted": "  <span weight=\"800\">muted</span>",
+    "format-icons": {
+      "default": ["", "", ""]
+    },
+    "on-click": "pavucontrol"
+  },
+
+  "custom/bluetooth": {
+    "format": "󰂯",
+    "on-click": "blueman-manager",
+    "tooltip": false
+  },
+
+  "custom/network": {
+    "exec": "$HOME/.config/waybar/scripts/network-status.sh",
+    "format": "{}",
+    "interval": 5,
+    "on-click": "nm-connection-editor",
+    "return-type": "json",
+    "tooltip": true
+  },
+
+  "custom/lock": {
+    "format": "",
+    "on-click": "hyprlock",
+    "tooltip": false
+  },
+
+  "custom/reboot": {
+    "format": "󰜉",
+    "on-click": "reboot",
+    "tooltip": false
+  },
+
+  "custom/power": {
+    "format": "⏻",
+    "on-click": "shutdown now",
+    "tooltip": false
+  },
+
+  "tray": {
+    "icon-size": 19,
+    "spacing": 10
+  }
+}

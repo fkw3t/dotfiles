@@ -1,0 +1,6 @@
+include "/usr/share/X11/locale/en_US.UTF-8/Compose"
+
+<dead_acute> <C> : "Ç"
+<dead_acute> <c> : "ç"
+<dead_tilde> <space> : "~"
+<dead_grave> <space> : "`"
