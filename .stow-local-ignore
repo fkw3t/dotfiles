@@ -1,0 +1,8 @@
+^/\.(git|gitignore|luarc\.json|zshrc\.local|zsh_history)$
+^/(README\.md|LICENSE)$
+^/\.config/opencode$
+^/\.config/nvim/lua/eliabnertxmq/plugins/opencode\.lua$
+^/\.config/hypr/(binds|env|hyprland|monitors)\.conf$
+^/\.config/hypr/scripts$
+^/\.config/waybar/scripts/workspace-[^/]+\.sh$
+.*\.bak$
