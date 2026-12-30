@@ -1,0 +1,23 @@
+palette = 0=#080808
+palette = 1=#D70000
+palette = 2=#789978
+palette = 2=#8BA1A1
+palette = 3=#f7bda6
+palette = 4=#7788AA
+palette = 5=#aa6666
+palette = 6=#708090
+palette = 7=#DEEEED
+palette = 8=#1C1C1C
+palette = 9=#FF5F5F
+palette = 10=#8EC07C
+palette = 11=#FFD7AF
+palette = 12=#83A598
+palette = 13=#D3869B
+palette = 14=#8BA1A1
+palette = 15=#EBDBB2
+
+background = #101010
+foreground = #DEEEED
+cursor-color = #DEEEED
+selection-background = #708090
+selection-foreground = #101010

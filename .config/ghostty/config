@@ -1,0 +1,7 @@
+config-file = lackluster-theme
+
+font-family = JetBrains Mono
+font-size = 16.0
+
+keybind = ctrl+arrow_up=scroll_page_up
+keybind = ctrl+arrow_down=scroll_page_down
