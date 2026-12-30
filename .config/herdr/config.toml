@@ -1,0 +1,17 @@
+onboarding = false
+
+[theme]
+name = "terminal"
+auto_switch = false
+
+[keys]
+# mirror the tmux shortcuts in ~/.tmux.conf
+prefix = "ctrl+s"
+focus_pane_left = "ctrl+h"
+focus_pane_down = "ctrl+j"
+focus_pane_up = "ctrl+k"
+focus_pane_right = "ctrl+l"
+previous_tab = "prefix+["
+next_tab = "prefix+]"
+split_horizontal = "prefix+v"
+split_vertical = "prefix+h"

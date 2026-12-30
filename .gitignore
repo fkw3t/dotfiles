@@ -1,2 +1,4 @@
 /.zshrc.local
 /.zsh_history
+/.config/herdr-app/mods/tmux-prefix/gpui-kit.d.ts
+/.config/herdr-app/mods/tmux-prefix/jsconfig.json
