@@ -32,5 +32,5 @@ vim.opt.colorcolumn = "110"
 
 vim.opt.hlsearch = true
 
--- set actual dir as base dir for commands
+-- optional: follow the current buffer’s directory
 -- vim.opt.autochdir = true

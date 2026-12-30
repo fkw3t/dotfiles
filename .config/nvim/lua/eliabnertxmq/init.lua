@@ -7,9 +7,9 @@ local defaultGroup = augroup("default", {})
 local autocmd = vim.api.nvim_create_autocmd
 
 autocmd({ "BufWritePre" }, {
-	group = defaultGroup,
-	pattern = "*",
-	command = [[%s/\s\+$//e]],
+  group = defaultGroup,
+  pattern = "*",
+  command = [[%s/\s\+$//e]],
 })
 
 vim.g.netrw_browse_split = 0
